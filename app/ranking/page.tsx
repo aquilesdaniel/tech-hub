@@ -37,7 +37,7 @@ import { PageHeader, PageLayout } from "@/components/page-layout";
 import { ProtectedRoute } from "@/components/protected-route";
 import { ScreenSpinner } from "@/components/screen-spinner";
 import { useAuth } from "@/contexts/auth-context";
-import { Button, Card, Separator } from "@heroui/react";
+import { Button, buttonVariants, Card, Separator } from "@heroui/react";
 import { Award, BookOpen, Target, Trophy, Users, Wallet } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -230,10 +230,11 @@ export default function RankingPage() {
                       total, independente do período.
                     </p>
                   </div>
-                  <Link href="/salgados" className="w-fit">
-                    <Button size="sm" variant="secondary">
-                      Ver salgados
-                    </Button>
+                  <Link
+                    href="/salgados"
+                    className={`w-fit ${buttonVariants({ size: "sm", variant: "secondary" })}`}
+                  >
+                    Ver salgados
                   </Link>
                 </Card.Content>
               </Card>
