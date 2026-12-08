@@ -202,7 +202,7 @@ export default function PaymentPage({
         toast.danger("Erro", {
           description: "Não foi possível carregar os dados desta cobrança.",
         });
-        router.push("/salgados");
+        router.replace("/salgados");
       } finally {
         setLoading(false);
       }

@@ -11,6 +11,7 @@ import { ScreenSpinner } from "@/components/screen-spinner";
 import { useAuth } from "@/contexts/auth-context";
 import {
   Button,
+  buttonVariants,
   Card,
   Chip,
   Input,
@@ -297,10 +298,11 @@ export default function SnacksPage() {
       id: "actions",
       header: "Ações",
       cell: ({ row }) => (
-        <Link href={`/salgados/detalhes/${row.original.id}`}>
-          <Button variant="outline" size="sm">
-            Detalhes
-          </Button>
+        <Link
+          href={`/salgados/detalhes/${row.original.id}`}
+          className={buttonVariants({ variant: "outline", size: "sm" })}
+        >
+          Detalhes
         </Link>
       ),
       meta: { align: "right" },

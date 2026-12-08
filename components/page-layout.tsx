@@ -1,7 +1,7 @@
 "use client";
 
 import { Navbar } from "@/components/navbar";
-import { Button } from "@heroui/react";
+import { buttonVariants } from "@heroui/react";
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import type React from "react";
@@ -34,11 +34,12 @@ export function PageHeader({
   return (
     <header className="flex flex-col gap-4">
       {backHref && (
-        <Link href={backHref} className="w-fit">
-          <Button size="sm" variant="outline">
-            <ArrowLeft aria-hidden />
-            Voltar
-          </Button>
+        <Link
+          href={backHref}
+          className={`w-fit ${buttonVariants({ size: "sm", variant: "outline" })}`}
+        >
+          <ArrowLeft aria-hidden />
+          Voltar
         </Link>
       )}
 

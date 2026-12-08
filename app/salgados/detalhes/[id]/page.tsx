@@ -88,7 +88,7 @@ export default function DebtDetailsPage({
         toast.danger("Erro", {
           description: "Não foi possível carregar os detalhes desta cobrança.",
         });
-        router.push("/salgados");
+        router.replace("/salgados");
       } finally {
         setLoading(false);
       }
